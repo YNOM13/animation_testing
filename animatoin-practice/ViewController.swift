@@ -6,14 +6,22 @@
 //
 
 import UIKit
+import Lottie
 
 class ViewController: UIViewController {
 
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        // Do any additional setup after loading the view.
+    @IBOutlet weak var animationView: LottieAnimationView?
+    
+    @IBAction func startedAnimationTest(_ sender: UIButton) {
+        animationView?.contentMode = .scaleAspectFit
+        animationView?.loopMode = .loop
+        animationView?.play()
     }
+    override func viewDidLoad() {
 
-
+      super.viewDidLoad()
+      
+     
+    }
 }
 

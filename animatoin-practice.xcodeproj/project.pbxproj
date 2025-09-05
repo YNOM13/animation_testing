@@ -7,15 +7,45 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		CE1321732B5EA3C7000EA6CF /* AnimationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1321722B5EA3C7000EA6CF /* AnimationViewController.swift */; };
+		CE1321772B5EE72E000EA6CF /* ButtonLoadingAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1321762B5EE72E000EA6CF /* ButtonLoadingAnimation.swift */; };
+		CE2ED4D52E01725F009537CD /* kokola.json in Resources */ = {isa = PBXBuildFile; fileRef = CE2ED4D42E01725E009537CD /* kokola.json */; };
+		CE30EE522D0C456A0094D424 /* sd.json in Resources */ = {isa = PBXBuildFile; fileRef = CE30EE512D0C456A0094D424 /* sd.json */; };
+		CE30EE542D0C52810094D424 /* ss.json in Resources */ = {isa = PBXBuildFile; fileRef = CE30EE532D0C52810094D424 /* ss.json */; };
+		CE3C07E72D4799E9006028BB /* animation.json in Resources */ = {isa = PBXBuildFile; fileRef = CE3C07E52D4799E9006028BB /* animation.json */; };
+		CE3C07E82D4799E9006028BB /* an.json in Resources */ = {isa = PBXBuildFile; fileRef = CE3C07E62D4799E9006028BB /* an.json */; };
+		CE5136D02D882B4C0062D4C3 /* exclamation_point_green.json in Resources */ = {isa = PBXBuildFile; fileRef = CE5136CF2D882B4C0062D4C3 /* exclamation_point_green.json */; };
+		CE57CBE32E01697A00DCB03D /* sdsdsd.json in Resources */ = {isa = PBXBuildFile; fileRef = CE57CBE22E01697A00DCB03D /* sdsdsd.json */; };
+		CE58E94E2E156E5400D7690B /* test45.json in Resources */ = {isa = PBXBuildFile; fileRef = CE58E94D2E156E5400D7690B /* test45.json */; };
+		CE58E9502E15706A00D7690B /* ji.json in Resources */ = {isa = PBXBuildFile; fileRef = CE58E94F2E15706A00D7690B /* ji.json */; };
 		CEA8B7942B5DA402000E8D70 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA8B7932B5DA402000E8D70 /* AppDelegate.swift */; };
 		CEA8B7962B5DA402000E8D70 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA8B7952B5DA402000E8D70 /* SceneDelegate.swift */; };
 		CEA8B7982B5DA402000E8D70 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA8B7972B5DA402000E8D70 /* ViewController.swift */; };
 		CEA8B79B2B5DA402000E8D70 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CEA8B7992B5DA402000E8D70 /* Main.storyboard */; };
 		CEA8B79D2B5DA405000E8D70 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CEA8B79C2B5DA405000E8D70 /* Assets.xcassets */; };
 		CEA8B7A02B5DA405000E8D70 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CEA8B79E2B5DA405000E8D70 /* LaunchScreen.storyboard */; };
+		CEA8B7B02B5DAF43000E8D70 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = CEA8B7AF2B5DAF43000E8D70 /* Lottie */; };
+		CEAB5E3E2E58710700A0A0C3 /* button_ooko.json in Resources */ = {isa = PBXBuildFile; fileRef = CEAB5E3D2E58710700A0A0C3 /* button_ooko.json */; };
+		CEC37AB72E60557100C7906C /* hello.json in Resources */ = {isa = PBXBuildFile; fileRef = CEC37AB52E60557100C7906C /* hello.json */; };
+		CEC37AB82E60557100C7906C /* solosolo.json in Resources */ = {isa = PBXBuildFile; fileRef = CEC37AB62E60557100C7906C /* solosolo.json */; };
+		CED36A512E688642005D95F7 /* edik_owl.json in Resources */ = {isa = PBXBuildFile; fileRef = CED36A4F2E688642005D95F7 /* edik_owl.json */; };
+		CED36A522E688642005D95F7 /* edik_owl2.json in Resources */ = {isa = PBXBuildFile; fileRef = CED36A502E688642005D95F7 /* edik_owl2.json */; };
+		CEDE5BF12E5F4157006E2E46 /* checkitok.json in Resources */ = {isa = PBXBuildFile; fileRef = CEDE5BEF2E5F4157006E2E46 /* checkitok.json */; };
+		CEDE5BF22E5F4157006E2E46 /* checkitout.json in Resources */ = {isa = PBXBuildFile; fileRef = CEDE5BF02E5F4157006E2E46 /* checkitout.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		CE1321722B5EA3C7000EA6CF /* AnimationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationViewController.swift; sourceTree = "<group>"; };
+		CE1321762B5EE72E000EA6CF /* ButtonLoadingAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonLoadingAnimation.swift; sourceTree = "<group>"; };
+		CE2ED4D42E01725E009537CD /* kokola.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kokola.json; sourceTree = "<group>"; };
+		CE30EE512D0C456A0094D424 /* sd.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sd.json; sourceTree = "<group>"; };
+		CE30EE532D0C52810094D424 /* ss.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ss.json; sourceTree = "<group>"; };
+		CE3C07E52D4799E9006028BB /* animation.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = animation.json; sourceTree = "<group>"; };
+		CE3C07E62D4799E9006028BB /* an.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = an.json; sourceTree = "<group>"; };
+		CE5136CF2D882B4C0062D4C3 /* exclamation_point_green.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = exclamation_point_green.json; sourceTree = "<group>"; };
+		CE57CBE22E01697A00DCB03D /* sdsdsd.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sdsdsd.json; sourceTree = "<group>"; };
+		CE58E94D2E156E5400D7690B /* test45.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = test45.json; sourceTree = "<group>"; };
+		CE58E94F2E15706A00D7690B /* ji.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ji.json; sourceTree = "<group>"; };
 		CEA8B7902B5DA402000E8D70 /* animatoin-practice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "animatoin-practice.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CEA8B7932B5DA402000E8D70 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		CEA8B7952B5DA402000E8D70 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -24,6 +54,13 @@
 		CEA8B79C2B5DA405000E8D70 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CEA8B79F2B5DA405000E8D70 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		CEA8B7A12B5DA405000E8D70 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CEAB5E3D2E58710700A0A0C3 /* button_ooko.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = button_ooko.json; sourceTree = "<group>"; };
+		CEC37AB52E60557100C7906C /* hello.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = hello.json; sourceTree = "<group>"; };
+		CEC37AB62E60557100C7906C /* solosolo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = solosolo.json; sourceTree = "<group>"; };
+		CED36A4F2E688642005D95F7 /* edik_owl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = edik_owl.json; sourceTree = "<group>"; };
+		CED36A502E688642005D95F7 /* edik_owl2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = edik_owl2.json; sourceTree = "<group>"; };
+		CEDE5BEF2E5F4157006E2E46 /* checkitok.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = checkitok.json; sourceTree = "<group>"; };
+		CEDE5BF02E5F4157006E2E46 /* checkitout.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = checkitout.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,17 +68,42 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CEA8B7B02B5DAF43000E8D70 /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		CE5464332D033CAA004DB2D8 /* animations */ = {
+			isa = PBXGroup;
+			children = (
+				CEC37AB52E60557100C7906C /* hello.json */,
+				CEC37AB62E60557100C7906C /* solosolo.json */,
+				CEDE5BEF2E5F4157006E2E46 /* checkitok.json */,
+				CED36A4F2E688642005D95F7 /* edik_owl.json */,
+				CED36A502E688642005D95F7 /* edik_owl2.json */,
+				CEDE5BF02E5F4157006E2E46 /* checkitout.json */,
+				CE57CBE22E01697A00DCB03D /* sdsdsd.json */,
+				CEAB5E3D2E58710700A0A0C3 /* button_ooko.json */,
+				CE5136CF2D882B4C0062D4C3 /* exclamation_point_green.json */,
+				CE30EE532D0C52810094D424 /* ss.json */,
+				CE2ED4D42E01725E009537CD /* kokola.json */,
+				CE30EE512D0C456A0094D424 /* sd.json */,
+				CE58E94D2E156E5400D7690B /* test45.json */,
+				CE3C07E52D4799E9006028BB /* animation.json */,
+				CE58E94F2E15706A00D7690B /* ji.json */,
+				CE3C07E62D4799E9006028BB /* an.json */,
+			);
+			path = animations;
+			sourceTree = "<group>";
+		};
 		CEA8B7872B5DA402000E8D70 = {
 			isa = PBXGroup;
 			children = (
 				CEA8B7922B5DA402000E8D70 /* animatoin-practice */,
 				CEA8B7912B5DA402000E8D70 /* Products */,
+				CEA8B7AE2B5DAF43000E8D70 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -56,15 +118,25 @@
 		CEA8B7922B5DA402000E8D70 /* animatoin-practice */ = {
 			isa = PBXGroup;
 			children = (
+				CE5464332D033CAA004DB2D8 /* animations */,
 				CEA8B7932B5DA402000E8D70 /* AppDelegate.swift */,
 				CEA8B7952B5DA402000E8D70 /* SceneDelegate.swift */,
 				CEA8B7972B5DA402000E8D70 /* ViewController.swift */,
 				CEA8B7992B5DA402000E8D70 /* Main.storyboard */,
+				CE1321762B5EE72E000EA6CF /* ButtonLoadingAnimation.swift */,
+				CE1321722B5EA3C7000EA6CF /* AnimationViewController.swift */,
 				CEA8B79C2B5DA405000E8D70 /* Assets.xcassets */,
 				CEA8B79E2B5DA405000E8D70 /* LaunchScreen.storyboard */,
 				CEA8B7A12B5DA405000E8D70 /* Info.plist */,
 			);
 			path = "animatoin-practice";
+			sourceTree = "<group>";
+		};
+		CEA8B7AE2B5DAF43000E8D70 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +155,9 @@
 			dependencies = (
 			);
 			name = "animatoin-practice";
+			packageProductDependencies = (
+				CEA8B7AF2B5DAF43000E8D70 /* Lottie */,
+			);
 			productName = "animatoin-practice";
 			productReference = CEA8B7902B5DA402000E8D70 /* animatoin-practice.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +186,9 @@
 				Base,
 			);
 			mainGroup = CEA8B7872B5DA402000E8D70;
+			packageReferences = (
+				CEA8B7A72B5DA9DD000E8D70 /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
 			productRefGroup = CEA8B7912B5DA402000E8D70 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -125,9 +203,25 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CEAB5E3E2E58710700A0A0C3 /* button_ooko.json in Resources */,
 				CEA8B7A02B5DA405000E8D70 /* LaunchScreen.storyboard in Resources */,
+				CE57CBE32E01697A00DCB03D /* sdsdsd.json in Resources */,
+				CE3C07E72D4799E9006028BB /* animation.json in Resources */,
+				CE5136D02D882B4C0062D4C3 /* exclamation_point_green.json in Resources */,
+				CED36A512E688642005D95F7 /* edik_owl.json in Resources */,
+				CED36A522E688642005D95F7 /* edik_owl2.json in Resources */,
+				CEC37AB72E60557100C7906C /* hello.json in Resources */,
+				CEC37AB82E60557100C7906C /* solosolo.json in Resources */,
+				CE58E94E2E156E5400D7690B /* test45.json in Resources */,
+				CE2ED4D52E01725F009537CD /* kokola.json in Resources */,
+				CE58E9502E15706A00D7690B /* ji.json in Resources */,
+				CE3C07E82D4799E9006028BB /* an.json in Resources */,
 				CEA8B79D2B5DA405000E8D70 /* Assets.xcassets in Resources */,
 				CEA8B79B2B5DA402000E8D70 /* Main.storyboard in Resources */,
+				CE30EE522D0C456A0094D424 /* sd.json in Resources */,
+				CE30EE542D0C52810094D424 /* ss.json in Resources */,
+				CEDE5BF12E5F4157006E2E46 /* checkitok.json in Resources */,
+				CEDE5BF22E5F4157006E2E46 /* checkitout.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -139,8 +233,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				CEA8B7982B5DA402000E8D70 /* ViewController.swift in Sources */,
+				CE1321772B5EE72E000EA6CF /* ButtonLoadingAnimation.swift in Sources */,
 				CEA8B7942B5DA402000E8D70 /* AppDelegate.swift in Sources */,
 				CEA8B7962B5DA402000E8D70 /* SceneDelegate.swift in Sources */,
+				CE1321732B5EA3C7000EA6CF /* AnimationViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -307,9 +403,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "Yaroslav.animatoin-practice";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -335,9 +435,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "Yaroslav.animatoin-practice";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -363,6 +467,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CEA8B7A72B5DA9DD000E8D70 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.3.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CEA8B7AF2B5DAF43000E8D70 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CEA8B7A72B5DA9DD000E8D70 /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CEA8B7882B5DA402000E8D70 /* Project object */;
 }
